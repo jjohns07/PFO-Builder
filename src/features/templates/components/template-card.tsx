@@ -6,7 +6,7 @@ import { TemplateArtwork } from "./template-artwork";
 
 export function TemplateCard({ template, linked = false }: { template: TemplateConcept; linked?: boolean }) {
   const card = (
-    <article id={linked ? undefined : template.id} className="h-full overflow-hidden rounded-xl border border-border bg-surface transition-[border-color,transform,box-shadow] duration-200 group-hover:-translate-y-1 group-hover:border-accent/40 group-hover:shadow-[0_8px_30px_#00000026]">
+    <article id={linked ? undefined : template.id} className="h-full overflow-hidden rounded-xl border border-border bg-surface transition-[border-color,transform,box-shadow] duration-(--duration-normal) group-hover:-translate-y-1 group-hover:border-accent/40 group-hover:shadow-card">
       <div className="relative overflow-hidden border-b border-border p-3 pb-0">
         <div className="overflow-hidden rounded-t-md border border-white/10 border-b-0">
           <TemplateArtwork variant={template.id} />

@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 const tones = {
   neutral: "border-border-strong bg-white/[0.035] text-muted",
   violet: "border-accent/20 bg-accent/10 text-accent-soft",
-  green: "border-emerald-400/15 bg-emerald-400/10 text-emerald-300",
+  green: "border-success/15 bg-success/10 text-success",
 };
 
 export function Badge({

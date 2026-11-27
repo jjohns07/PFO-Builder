@@ -11,12 +11,16 @@
   --sidebar: #141419;
   --border: #292832;
   --border-strong: #383641;
-  --muted: #a09daE;
+  --muted: #a09dae;
   --subtle: #827f91;
   --accent: #8756e8;
   --accent-hover: #9868f5;
   --accent-soft: #ba9af9;
   --accent-surface: #272036;
+  --success: #6ee7b7;
+  --duration-fast: 180ms;
+  --duration-normal: 200ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --sidebar-width: 232px;
   --header-height: 72px;
   --content-width: 1440px;
@@ -37,12 +41,15 @@
   --color-accent-hover: var(--accent-hover);
   --color-accent-soft: var(--accent-soft);
   --color-accent-surface: var(--accent-surface);
+  --color-success: var(--success);
   --font-sans: var(--font-geist), Arial, Helvetica, sans-serif;
   --radius-sm: 6px;
   --radius-md: 8px;
   --radius-lg: 10px;
   --radius-xl: 14px;
   --radius-2xl: 18px;
+  --shadow-accent: 0 3px 14px #8756e826;
+  --shadow-card: 0 8px 30px #00000026;
   --animate-enter: enter 420ms ease-out both;
 
   @keyframes enter {

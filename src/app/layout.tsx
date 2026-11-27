@@ -12,7 +12,7 @@ const geist = localFont({
 });
 
 export const metadata: Metadata = {
-  title: { default: "Folio — A space for your best work", template: "%s | Folio" },
+  title: { default: siteConfig.title, template: `%s | ${siteConfig.name}` },
   description: siteConfig.description,
   applicationName: siteConfig.name,
 };

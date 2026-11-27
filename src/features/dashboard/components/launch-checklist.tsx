@@ -1,9 +1,17 @@
+import type { Route } from "next";
 import Link from "next/link";
 import { ArrowUpRight, Check, CircleDashed, LockKeyhole } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 
-const steps = [
+interface LaunchStep {
+  title: string;
+  description: string;
+  complete?: boolean;
+  href?: Route;
+}
+
+const steps: readonly LaunchStep[] = [
   { title: "Explore your workspace", description: "You’re right where you should be.", complete: true },
   { title: "Find your style", description: "Take a look at the template collection.", href: "/templates" },
   { title: "Make it your own", description: "Add your story and your best work." },
