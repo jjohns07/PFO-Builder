@@ -21,13 +21,13 @@ npm run build     # Production build with Turbopack
 npm start         # Serve the production build
 ```
 
-Run type generation and production builds after stopping the development server. Next.js 16 does not run ESLint during `next build`, so lint is a separate check.
+Next.js keeps development output in `.next/dev`, so the production build can run while the development server is open. Run lint separately from the build.
 
 ## Stack
 
 - Next.js 16.4.6 with App Router and Server Components
 - TypeScript with strict checking and the `@/*` source alias
-- Tailwind CSS 4 with the existing `@tailwindcss/turbopack` integration
+- Tailwind CSS 4 through `@tailwindcss/postcss`
 - Lucide React icons
 - Locally hosted variable Geist font with its bundled license
 - Vercel deployment target

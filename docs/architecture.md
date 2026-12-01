@@ -67,6 +67,6 @@ No authentication, Supabase client, database schema, portfolio form, live previe
 
 ## Validation and deployment
 
-Use Node.js 24.x. Run ESLint, generated route/TypeScript checks, and a production build independently. Turbopack is the configured development and production bundler, with the existing Tailwind CSS loader. Do not add an additional PostCSS pipeline for the same stylesheet.
+Use Node.js 24.x. Run ESLint, generated route/TypeScript checks, and a production build independently. Turbopack bundles development and production builds. `postcss.config.mjs` processes Tailwind CSS through the Next.js PostCSS pipeline.
 
 Verify workspace routes in development and production, then exercise the drawer, active navigation, gallery filters, keyboard behavior, and layout at desktop, tablet, and mobile sizes. Vercel can use its standard Next.js preset with `npm run build`; no deployment-specific source code is needed for the foundation.

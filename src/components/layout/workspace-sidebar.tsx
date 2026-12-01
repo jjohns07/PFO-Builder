@@ -1,6 +1,5 @@
 import Link from "next/link";
 import {
-  ArrowUpRight,
   ChartNoAxesCombined,
   ChevronRight,
   CircleHelp,
@@ -8,7 +7,6 @@ import {
   LayoutTemplate,
   PanelsTopLeft,
   Settings2,
-  Sparkles,
   type LucideIcon,
 } from "lucide-react";
 import { Brand } from "@/components/brand";
@@ -51,48 +49,21 @@ export function WorkspaceSidebar() {
       </Link>
 
       <Link href="/settings" className={styles.workspaceCard}>
-        <span className={styles.workspaceAvatar}>W</span>
-        <span className="min-w-0 flex-1">
-          <span className="block text-xs font-medium text-foreground">Personal workspace</span>
-          <span className="mt-1 block text-[10px] text-muted">A space for your work</span>
-        </span>
+        <span className={styles.workspaceAvatar} aria-hidden="true">W</span>
+        <span className="min-w-0 flex-1 text-sm font-medium text-foreground">Personal workspace</span>
         <ChevronRight size={14} className="text-subtle" aria-hidden="true" />
       </Link>
 
-      <nav aria-label="Main navigation" className="mt-7">
+      <nav aria-label="Main navigation" className="mt-7 mb-6">
         <p className={styles.navLabel}>Workspace</p>
         <div className="mt-3 space-y-1">
           <NavigationLinks items={workspaceNavigation} />
         </div>
       </nav>
 
-      <div className={styles.sidebarBottom}>
-        <div className={styles.inspirationCard}>
-          <div className={styles.inspirationIcon}>
-            <Sparkles size={18} strokeWidth={1.5} aria-hidden="true" />
-          </div>
-          <p className="mt-3 text-[13px] font-medium">Made to be seen.</p>
-          <p className="mt-1.5 text-[11px] leading-[1.8] text-muted">
-            Your work is one of a kind.<br />Your portfolio should be, too.
-          </p>
-          <Link href="/templates" className="mt-4 inline-flex items-center gap-2 text-[11px] font-medium text-accent-soft transition-colors hover:text-white">
-            Find your inspiration <ArrowUpRight size={13} aria-hidden="true" />
-          </Link>
-        </div>
-
-        <nav aria-label="Workspace support" className="mt-5 space-y-1">
-          <NavigationLinks items={supportNavigation} />
-        </nav>
-
-        <div className={styles.sidebarFooter}>
-          <span className="flex size-8 items-center justify-center rounded-full border border-violet-300/20 bg-[#30283f] text-xs font-medium text-violet-200">F</span>
-          <span className="flex-1">
-            <span className="block text-xs font-medium">Your creative space</span>
-            <span className="mt-1 block text-[10px] text-muted">Make it yours.</span>
-          </span>
-          <span className="size-1.5 rounded-full bg-accent-soft" aria-hidden="true" />
-        </div>
-      </div>
+      <nav aria-label="Workspace support" className="mt-auto space-y-1 border-t border-border pt-3">
+        <NavigationLinks items={supportNavigation} />
+      </nav>
     </div>
   );
 }

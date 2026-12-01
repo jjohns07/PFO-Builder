@@ -67,7 +67,11 @@ export function MobileNavigation({ children }: { children: ReactNode }) {
         onClick={(event) => {
           const target = event.target;
           // Event delegation lets the sidebar content remain server-rendered.
-          if (target === event.currentTarget || (target instanceof Element && target.closest("a[href]"))) {
+          const followsLink =
+            target instanceof Element &&
+            target.closest("a[href]") &&
+            !event.altKey && !event.ctrlKey && !event.metaKey && !event.shiftKey;
+          if (target === event.currentTarget || followsLink) {
             closeMenu();
           }
         }}
